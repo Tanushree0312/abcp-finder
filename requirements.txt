@@ -1,0 +1,15 @@
+# Core inference (required by ABCP_finder.py)
+torch>=2.0
+transformers>=4.40
+numpy>=1.24
+pandas>=2.0
+tqdm>=4.65
+
+# Training and evaluation (training/)
+scikit-learn>=1.3
+matplotlib>=3.7
+seaborn>=0.13
+
+# Data preparation (data/)
+biopython>=1.81
+scipy>=1.11
